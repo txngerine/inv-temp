@@ -117,7 +117,7 @@ export default function FamilySection() {
             With Best Compliments From
           </span>
           <p className="text-lg md:text-xl font-heading font-light tracking-wide text-gold-100">
-            Badusha &Anzia
+            Muhammed Badusha, Anzia Thanseer, Isha &amp; Ewaan
           </p>
         </motion.div>
       </div>
