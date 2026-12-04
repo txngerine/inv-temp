@@ -26,9 +26,9 @@ const EVENTS: WeddingEvent[] = [
     arabicTitle: "النكاح",
     date: "Sunday, January 10, 2027",
     time: "11:30 AM",
-    venueName: "Thangal Nagar Juma Masjid",
+    venueName: "K. Karunakaran Community Hall",
     venueAddress: "Palluruthy",
-    mapLink: "https://www.google.com/maps/search/?api=1&query=Thangal+Nagar+Juma+Masjid,+Palluruthy",
+    mapLink: "https://www.google.com/maps/search/?api=1&query=K.+Karunakaran+Community+Hall,+Palluruthy",
     calendarDetails: {
       title: "Nikah Ceremony: Farhana & Muhammed Razil",
       start: "20270110T060000Z", // 11:30 AM IST = 06:00 UTC

@@ -126,7 +126,7 @@ export default function HeroSection() {
           <div className="hidden sm:block w-1.5 h-1.5 rounded-full bg-gold-400"></div>
           <div className="flex items-center gap-2 justify-center text-center">
             <MapPin className="w-4 h-4 text-gold-400 shrink-0" />
-            <span>Thangal Nagar Juma Masjid, Palluruthy</span>
+            <span>K. Karunakaran Community Hall, Palluruthy</span>
           </div>
         </motion.div>
 

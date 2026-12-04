@@ -18,14 +18,14 @@ const ITEMS: ScheduleItem[] = [
     time: "11:30 AM",
     title: "The Sacred Nikah",
     arabicSubtitle: "عقد النكاح",
-    description: "The Nikah ceremony at Thangal Nagar Juma Masjid, Palluruthy, In Sha Allah.",
+    description: "The Nikah ceremony at K. Karunakaran Community Hall, Palluruthy, In Sha Allah.",
     icon: <BookOpen className="w-5 h-5 text-emerald-deep" />,
   },
   {
     time: "After Nikah",
     title: "Celebration & Feast",
     arabicSubtitle: "وليمة الزفاف",
-    description: "Join us at the Community Hall, Kacherippady, Palluruthy to share in our joy.",
+    description: "Join us at K. Karunakaran Community Hall, Palluruthy to share in our joy.",
     icon: <Utensils className="w-5 h-5 text-emerald-deep" />,
   },
 ];
