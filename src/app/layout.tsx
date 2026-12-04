@@ -29,10 +29,10 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: "The Nikkah Ceremony of Farhana & Razil",
-  description: "Under the grace of Allah (SWT), you are cordially invited to witness the sacred Nikkah ceremony of Farhana and Muhammed Razil on Sunday, January 10, 2027. Please share your blessings.",
+  title: "The Nikah Ceremony of Farhana & Razil",
+  description: "Under the grace of Allah (SWT), you are cordially invited to witness the sacred Nikah ceremony of Farhana and Muhammed Razil on Sunday, January 10, 2027. Please share your blessings.",
   keywords: [
-    "Nikkah Ceremony",
+    "Nikah Ceremony",
     "Wedding Invitation",
     "Farhana & Razil",
     "Farhana & Muhammed Razil",
@@ -41,8 +41,8 @@ export const metadata: Metadata = {
     "Wedding Microsite"
   ],
   openGraph: {
-    title: "Nikkah Ceremony of Farhana & Razil",
-    description: "Witness the sacred Nikkah ceremony of Farhana and Muhammed Razil on Sunday, January 10, 2027.",
+    title: "Nikah Ceremony of Farhana & Razil",
+    description: "Witness the sacred Nikah ceremony of Farhana and Muhammed Razil on Sunday, January 10, 2027.",
     type: "website",
   }
 };
