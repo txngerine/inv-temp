@@ -30,10 +30,10 @@ const EVENTS: WeddingEvent[] = [
     venueAddress: "Palluruthy",
     mapLink: "https://www.google.com/maps/search/?api=1&query=Thangal+Nagar+Juma+Masjid,+Palluruthy",
     calendarDetails: {
-      title: "Nikah Ceremony: Muhammed Razil & Farhana",
+      title: "Nikah Ceremony: Farhana & Muhammed Razil",
       start: "20270110T060000Z", // 11:30 AM IST = 06:00 UTC
       end: "20270110T080000Z",
-      description: "You are invited to witness the sacred Nikah ceremony of Muhammed Razil and Farhana.",
+      description: "You are invited to witness the sacred Nikah ceremony of Farhana and Muhammed Razil.",
     },
   },
 ];

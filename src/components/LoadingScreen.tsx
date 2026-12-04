@@ -69,7 +69,7 @@ export default function LoadingScreen({ onComplete }: LoadingScreenProps) {
               transition={{ delay: 0.6, duration: 1.2 }}
               className="text-2xl sm:text-3xl md:text-4xl font-heading text-gold-200 tracking-wide font-light mb-8 px-4"
             >
-              Muhammed Razil & Farhana
+              Farhana & Muhammed Razil
             </motion.h1>
           </div>
 

@@ -98,9 +98,9 @@ export default function HeroSection() {
         <motion.div variants={itemVariants} className="relative py-2 w-full">
           {/* Subtle gold text glows */}
           <h1 className="text-4xl xs:text-5xl sm:text-7xl md:text-8xl font-heading font-light tracking-wide flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-6 text-gold-100">
-            <span>Razil</span>
-            <span className="text-2xl sm:text-5xl font-arabic text-gold-400 my-0.5 sm:my-0">&</span>
             <span>Farhana</span>
+            <span className="text-2xl sm:text-5xl font-arabic text-gold-400 my-0.5 sm:my-0">&</span>
+            <span>Razil</span>
           </h1>
           <p className="text-[10px] sm:text-sm tracking-[0.3em] sm:tracking-[0.4em] uppercase mt-4 font-sans font-light text-gold-300">
             We Are Tying The Knot
