@@ -13,13 +13,13 @@ const MEMBERS: CoupleMember[] = [
   {
     name: "Farhana",
     role: "Bride",
-    parents: "Mr. Yahiya & Mrs. Ajeesha Yahiya",
+    parents: "Mr. Akbar A.U & Mrs. Jasmin Akbar",
     parentsTitle: "Daughter of",
   },
   {
     name: "Muhammed Razil",
     role: "Groom",
-    parents: "Mr. Akbar A.U & Mrs. Jasmin Akbar",
+    parents: "Mr. Yahiya & Mrs. Ajeesha Yahiya",
     parentsTitle: "Son of",
   },
 ];
