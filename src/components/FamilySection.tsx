@@ -13,20 +13,20 @@ interface FamilySide {
 }
 
 const FAMILY_INFO: FamilySide[] = [
-  {
-    side: "Groom",
-    arabicHeading: "عائلة العريس",
-    parents: "Mr. Yahiya & Mrs. Ajeesha Yahiya",
-    parentsTitle: "Parents of the Groom",
-    address: "Kuzhikandathil House, Mangalath Parambu, Mattancherry",
-  },
-  {
+{
     side: "Bride",
     arabicHeading: "عائلة العروس",
     parents: "Mr. Akbar A.U & Mrs. Jasmin Akbar",
     parentsTitle: "Parents of the Bride",
     address: "Pulikkal Parambu, Shashi Road, Palluruthy",
     contact: "9072834121 · 8129218422",
+  },
+  {
+    side: "Groom",
+    arabicHeading: "عائلة العريس",
+    parents: "Mr. Yahiya & Mrs. Ajeesha Yahiya",
+    parentsTitle: "Parents of the Groom",
+    address: "Kuzhikandathil House, Mangalath Parambu, Mattancherry",
   },
 ];
 
@@ -117,7 +117,7 @@ export default function FamilySection() {
             With Best Compliments From
           </span>
           <p className="text-lg md:text-xl font-heading font-light tracking-wide text-gold-100">
-            Anzia & Badusha
+            Badusha &Anzia
           </p>
         </motion.div>
       </div>
