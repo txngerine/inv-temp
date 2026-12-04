@@ -30,9 +30,6 @@ const montserrat = Montserrat({
 
 export const metadata: Metadata = {
   title: "The Nikkah Ceremony of Razil & Farhana",
-  icons: {
-    icon: "/logo.png",
-  },
   description: "Under the grace of Allah (SWT), you are cordially invited to witness the sacred Nikkah ceremony of Muhammed Razil and Farhana on Sunday, January 10, 2027. Please share your blessings.",
   keywords: [
     "Nikkah Ceremony",
