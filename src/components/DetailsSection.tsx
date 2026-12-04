@@ -8,7 +8,6 @@ interface WeddingEvent {
   title: string;
   arabicTitle: string;
   date: string;
-  hijriDate: string;
   time: string;
   venueName: string;
   venueAddress: string;
@@ -25,17 +24,16 @@ const EVENTS: WeddingEvent[] = [
   {
     title: "The Nikah Ceremony",
     arabicTitle: "النكاح",
-    date: "Saturday, July 04, 2026",
-    hijriDate: "١٩ محرم",
-    time: "1:00 PM Onwards",
-    venueName: "Green Oak Auditorium",
-    venueAddress: "Iringath",
-    mapLink: "https://www.google.com/maps/search/?api=1&query=Green+Oak+Auditorium,+Iringath",
+    date: "Sunday, January 10, 2027",
+    time: "11:30 AM",
+    venueName: "Thangal Nagar Juma Masjid",
+    venueAddress: "Palluruthy",
+    mapLink: "https://www.google.com/maps/search/?api=1&query=Thangal+Nagar+Juma+Masjid,+Palluruthy",
     calendarDetails: {
-      title: "Nikah Ceremony: Shasna & Shafeeq",
-      start: "20260704T073000Z", // UTC representation of 1:00 PM (assuming UTC+5.5 offset, 7:30 AM UTC)
-      end: "20260704T123000Z",
-      description: "You are invited to witness the sacred Nikah ceremony of Shasna Navas and Muhammed Shafeeq.",
+      title: "Nikah Ceremony: Muhammed Razil & Farhana",
+      start: "20270110T060000Z", // 11:30 AM IST = 06:00 UTC
+      end: "20270110T080000Z",
+      description: "You are invited to witness the sacred Nikah ceremony of Muhammed Razil and Farhana.",
     },
   },
 ];
@@ -130,8 +128,6 @@ export default function DetailsSection() {
                     </h4>
                     <p className="text-gold-100 flex items-center gap-1.5 flex-wrap">
                       <span>{event.date}</span>
-                      <span className="text-gold-400/60">•</span>
-                      <span className="font-arabic text-[15px] text-gold-300 translate-y-[1px]">{event.hijriDate}</span>
                     </p>
                   </div>
                 </div>

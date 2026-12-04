@@ -2,7 +2,7 @@
 
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { Heart, Sparkles, BookOpen, Utensils, Compass } from "lucide-react";
+import { BookOpen, Utensils } from "lucide-react";
 
 
 interface ScheduleItem {
@@ -15,39 +15,18 @@ interface ScheduleItem {
 
 const ITEMS: ScheduleItem[] = [
   {
-    time: "1:00 PM",
-    title: "Arrival of Guests",
-    arabicSubtitle: "وصول الضيوف",
-    description: "Guests arrive at the venue, welcomed with warm greetings and blessings.",
-    icon: <Compass className="w-5 h-5 text-emerald-deep" />,
-  },
-  {
-    time: "1:30 PM",
+    time: "11:30 AM",
     title: "The Sacred Nikah",
     arabicSubtitle: "عقد النكاح",
-    description: "The solemnization of vows and signing of the marriage contract in the presence of witnesses.",
+    description: "The Nikkah ceremony at Thangal Nagar Juma Masjid, Palluruthy, In Sha Allah.",
     icon: <BookOpen className="w-5 h-5 text-emerald-deep" />,
   },
   {
-    time: "2:00 PM",
-    title: "The Royal Lunch",
-    arabicSubtitle: "غداء الزفاف",
-    description: "A gourmet traditional feast served to celebrate the newlywed couple's union.",
+    time: "After Nikah",
+    title: "Celebration & Feast",
+    arabicSubtitle: "وليمة الزفاف",
+    description: "Join us at the Community Hall, Kacherippady, Palluruthy to share in our joy.",
     icon: <Utensils className="w-5 h-5 text-emerald-deep" />,
-  },
-  {
-    time: "3:30 PM",
-    title: "Ring Exchange & Dua",
-    arabicSubtitle: "تبادل الخواتم والدعاء",
-    description: "Exchanging rings followed by a collective prayer of blessings for the couple's eternal journey.",
-    icon: <Heart className="w-5 h-5 text-emerald-deep" />,
-  },
-  {
-    time: "4:30 PM",
-    title: "The Rukhsati",
-    arabicSubtitle: "الرخصتي",
-    description: "A heartfelt farewell as the bride begins her new chapter, accompanied by prayers and blessings.",
-    icon: <Sparkles className="w-5 h-5 text-emerald-deep" />,
   },
 ];
 

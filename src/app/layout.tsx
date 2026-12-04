@@ -29,23 +29,23 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: "The Nikkah Ceremony of Shasna & Shafeeq",
+  title: "The Nikkah Ceremony of Razil & Farhana",
   icons: {
     icon: "/logo.png",
   },
-  description: "Under the grace of Allah (SWT), you are cordially invited to witness the sacred Nikkah ceremony of Shasna Navas and Muhammed Shafeeq on Saturday, July 04, 2026. Please share your blessings.",
+  description: "Under the grace of Allah (SWT), you are cordially invited to witness the sacred Nikkah ceremony of Muhammed Razil and Farhana on Sunday, January 10, 2027. Please share your blessings.",
   keywords: [
     "Nikkah Ceremony",
     "Wedding Invitation",
-    "Shasna & Shafeeq",
-    "Shasna Navas & Muhammed Shafeeq",
+    "Razil & Farhana",
+    "Muhammed Razil & Farhana",
     "Islamic Wedding",
     "Luxury Wedding Invitation",
     "Wedding Microsite"
   ],
   openGraph: {
-    title: "Nikkah Ceremony of Shasna & Shafeeq",
-    description: "Witness the sacred Nikkah ceremony of Shasna Navas and Muhammed Shafeeq on Saturday, July 04, 2026.",
+    title: "Nikkah Ceremony of Razil & Farhana",
+    description: "Witness the sacred Nikkah ceremony of Muhammed Razil and Farhana on Sunday, January 10, 2027.",
     type: "website",
   }
 };

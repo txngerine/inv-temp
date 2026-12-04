@@ -12,6 +12,11 @@ interface Track {
 
 const PLAYLIST: Track[] = [
   {
+    title: "Our Wedding Song",
+    category: "Farhana & Razil",
+    url: "/music/wedding.mp3",
+  },
+  {
     title: "American Wedding",
     category: "Frank Ocean Instrumental",
     url: "/music/Frank Ocean - American Wedding Karaoke Instrumental Lower Higher Female & Original Key.mp3",

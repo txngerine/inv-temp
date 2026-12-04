@@ -9,22 +9,24 @@ interface FamilySide {
   parents: string;
   parentsTitle: string;
   address: string;
+  contact?: string;
 }
 
 const FAMILY_INFO: FamilySide[] = [
   {
-    side: "Bride",
-    arabicHeading: "عائلة العروس",
-    parents: "Mr. Shanavas & Mrs. Shaniba Navas",
-    parentsTitle: "Parents of the Bride",
-    address: "Karuvoth House, Iringath",
-  },
-  {
     side: "Groom",
     arabicHeading: "عائلة العريس",
-    parents: "Noushad (late) & Haseena Noushad",
+    parents: "Mr. Yahiya & Mrs. Ajeesha Yahiya",
     parentsTitle: "Parents of the Groom",
-    address: "Vadakkayil House, Payyoli Angadi, Thurayur",
+    address: "Kuzhikandathil House, Mangalath Parambu, Mattancherry",
+  },
+  {
+    side: "Bride",
+    arabicHeading: "عائلة العروس",
+    parents: "Mr. Akbar A.U & Mrs. Jasmin Akbar",
+    parentsTitle: "Parents of the Bride",
+    address: "Pulikkal Parambu, Shashi Road, Palluruthy",
+    contact: "9072834121 · 8129218422",
   },
 ];
 
@@ -93,6 +95,11 @@ export default function FamilySection() {
                 <p className="text-sm font-serif italic font-light tracking-wide text-gold-200/80">
                   {family.address}
                 </p>
+                {family.contact && (
+                  <p className="text-xs font-sans tracking-widest text-gold-300/80">
+                    {family.contact}
+                  </p>
+                )}
               </div>
             </motion.div>
           ))}
@@ -110,7 +117,7 @@ export default function FamilySection() {
             With Best Compliments From
           </span>
           <p className="text-lg md:text-xl font-heading font-light tracking-wide text-gold-100">
-            Karuvoth Family & Musaliyaravida Family
+            Anzia & Badusha
           </p>
         </motion.div>
       </div>

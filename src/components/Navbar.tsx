@@ -7,7 +7,6 @@ import { motion, AnimatePresence } from "framer-motion";
 const NAV_ITEMS = [
   { label: "Welcome", href: "#welcome" },
   { label: "Couple", href: "#couple" },
-  { label: "Story", href: "#story" },
   { label: "Details", href: "#details" },
   { label: "Schedule", href: "#schedule" },
   { label: "Family", href: "#family" },
@@ -103,9 +102,9 @@ export default function Navbar() {
             onClick={(e) => handleLinkClick(e, "#hero")}
             className="flex items-center gap-1.5 font-heading text-lg sm:text-xl md:text-2xl font-semibold tracking-widest text-gold-200"
           >
-            <span>S</span>
+            <span>R</span>
             <span className="text-xs text-gold-400 font-serif font-light">&</span>
-            <span>S</span>
+            <span>F</span>
           </a>
 
           {/* Desktop Links */}
@@ -160,7 +159,7 @@ export default function Navbar() {
             <div className="absolute inset-0 opacity-10 bg-[linear-gradient(to_right,#cb8d54_1px,transparent_1px),linear-gradient(to_bottom,#cb8d54_1px,transparent_1px)] bg-[size:32px_32px]"></div>
 
             <nav className="flex flex-col items-center gap-6 text-center z-10">
-              <span className="text-3xl font-heading text-gold-200 mb-4">Shasna & Shafeeq</span>
+              <span className="text-3xl font-heading text-gold-200 mb-4">Razil & Farhana</span>
               {NAV_ITEMS.map((item, idx) => (
                 <motion.a
                   initial={{ opacity: 0, y: 15 }}

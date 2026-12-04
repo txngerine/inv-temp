@@ -9,8 +9,8 @@ export default function Footer() {
 
   const handleShare = async () => {
     const shareData = {
-      title: "Nikah Invitation: Shasna & Shafeeq",
-      text: "You are cordially invited to witness the sacred Nikah union of Shasna Navas and Muhammed Shafeeq on July 04, 2026.",
+      title: "Nikah Invitation: Razil & Farhana",
+      text: "You are cordially invited to witness the sacred Nikah union of Muhammed Razil and Farhana on January 10, 2027.",
       url: window.location.href,
     };
 
@@ -45,7 +45,7 @@ export default function Footer() {
         {/* Monogram */}
         <div className="flex flex-col items-center gap-1">
             <span className="text-3xl font-heading font-light tracking-widest text-gold-200">
-              S & S
+              R & F
             </span>
             <span className="text-[9px] tracking-[0.3em] uppercase font-sans font-semibold text-gold-400">
               Sacred Covenant
@@ -85,7 +85,7 @@ export default function Footer() {
 
         {/* Small Footer Notice */}
         <div className="flex flex-col items-center gap-2 mt-4 text-[10px] tracking-[0.15em] uppercase font-light text-gold-400/50">
-          <div>&copy; 2026 Shasna & Shafeeq. All Rights Reserved.</div>
+          <div>&copy; 2026 Razil & Farhana. All Rights Reserved.</div>
         </div>
       </div>
 

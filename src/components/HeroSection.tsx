@@ -12,9 +12,9 @@ export default function HeroSection() {
     seconds: 0,
   });
 
-  // Calculate Countdown (Target: December 18, 2026 at 16:00:00)
+  // Calculate Countdown (Target: January 10, 2027 at 11:30 AM)
   useEffect(() => {
-    const targetDate = new Date("2026-07-04T13:00:00").getTime();
+    const targetDate = new Date("2027-01-10T11:30:00").getTime();
 
     const updateTimer = () => {
       const now = new Date().getTime();
@@ -98,9 +98,9 @@ export default function HeroSection() {
         <motion.div variants={itemVariants} className="relative py-2 w-full">
           {/* Subtle gold text glows */}
           <h1 className="text-4xl xs:text-5xl sm:text-7xl md:text-8xl font-heading font-light tracking-wide flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-6 text-gold-100">
-            <span>Shasna</span>
+            <span>Razil</span>
             <span className="text-2xl sm:text-5xl font-arabic text-gold-400 my-0.5 sm:my-0">&</span>
-            <span>Shafeeq</span>
+            <span>Farhana</span>
           </h1>
           <p className="text-[10px] sm:text-sm tracking-[0.3em] sm:tracking-[0.4em] uppercase mt-4 font-sans font-light text-gold-300">
             We Are Tying The Knot
@@ -115,20 +115,18 @@ export default function HeroSection() {
           <div className="flex items-center gap-2 text-center justify-center">
             <Calendar className="w-4 h-4 text-gold-400 shrink-0" />
             <span className="flex items-center gap-1.5 flex-wrap justify-center">
-              <span>Saturday, July 04, 2026</span>
-              <span className="text-gold-400/60">•</span>
-              <span className="font-arabic text-[15px] text-gold-300 translate-y-[1px]">١٩ محرم</span>
+              <span>Sunday, January 10, 2027</span>
             </span>
           </div>
           <div className="hidden sm:block w-1.5 h-1.5 rounded-full bg-gold-400"></div>
           <div className="flex items-center gap-2 justify-center">
             <Clock className="w-4 h-4 text-gold-400 shrink-0" />
-            <span>1:00 PM onwards</span>
+            <span>Nikkah 11:30 AM</span>
           </div>
           <div className="hidden sm:block w-1.5 h-1.5 rounded-full bg-gold-400"></div>
           <div className="flex items-center gap-2 justify-center text-center">
             <MapPin className="w-4 h-4 text-gold-400 shrink-0" />
-            <span>Green Oak Auditorium</span>
+            <span>Thangal Nagar Juma Masjid, Palluruthy</span>
           </div>
         </motion.div>
 
